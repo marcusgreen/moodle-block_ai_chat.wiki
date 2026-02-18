@@ -1,4 +1,4 @@
-# Page type
+# Page type: page-question-type-multianswer
 ## 1. Basic Structure (Syntax Core)
 
 Every gap within a question text is defined by curly braces `{}`. The content follows this schema:
