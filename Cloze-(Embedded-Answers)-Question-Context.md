@@ -1,5 +1,7 @@
 # Moodle Cloze (Embedded Answers) Question Type: AI Agent Context
 
+## Pagetype: page-question-type-multianswer
+
 The Cloze question type in Moodle, formally known as "Embedded Answers (Cloze)," is one of the most flexible and powerful question formats available in the Moodle quiz module. Unlike standard question types that present a single interaction point, Cloze questions allow educators to embed multiple response fields directly within a passage of text using a special encoding syntax. This makes them ideal for fill-in-the-blank exercises, inline multiple-choice selections, and mixed-format assessments within a single question.
 
 ## Syntax and Structure
