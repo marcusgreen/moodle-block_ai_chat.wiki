@@ -4,7 +4,7 @@ Context for the STACK (maths) question type
 
 ## Introduction to STACK
 
-STACK (System for Teaching and Assessment using a Computer algebra Kernel) is a sophisticated question type for Moodle that enables the creation of mathematical questions with computer algebra system (CAS) support. Unlike traditional multiple-choice questions, STACK allows for dynamic mathematical content, symbolic input, and intelligent feedback based on mathematical properties rather than just string matching.
+STACK (System for Teaching and Assessment using a Computer algebra Kernel) is a Moodle question type for that enables the creation of mathematical questions with computer algebra system (CAS) support. 
 
 The main documentation can be found at https://docs.stack-assessment.org/en/
 ## Core Components of STACK Questions
@@ -20,7 +20,7 @@ Variables can be randomized using functions like `rand()` or `random_permutation
 Comments are in the form /* comment here */
 
 ### Question Text
-The question text area supports HTML and LaTeX for mathematical notation. Use `\( ... \)` for inline mathematics and  for display mathematics. This area presents the problem to students and can include dynamic content using the `(@variable@)` or `(#variable#)`  for simple value substitution without LaTex rendering syntax to insert computed values.
+The question text area supports HTML and LaTeX for mathematical notation. Use `\( ... \)` for inline mathematics and  for display mathematics. This area presents the problem to students and can include  `{#variable#]`  for simple value or variable  substitution without LaTex rendering syntax and to  insert computed values `{@variable@}` 
 
 ### Input Areas
 STACK provides various input types:
@@ -131,4 +131,3 @@ Use LaTeX extensively for professional presentation:
 - `\sqrt{x}` for square roots
 - `\int_a^b` for integrals
 - `\begin{array}{cc} ... \end{array}` for matrices
-
