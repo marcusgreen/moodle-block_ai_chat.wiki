@@ -1,5 +1,7 @@
 Context for the STACK (maths) question type
 
+Page type;page-question-type-stack
+
 # Creating STACK Questions for Mathematics in Moodle
 
 ## Introduction to STACK
